@@ -1,0 +1,54 @@
+name: Daily Casualty Refresh
+
+on:
+  schedule:
+    # Runs every day at 14:00 UTC (9:00 AM EST / 6:00 AM PST)
+    - cron: '0 14 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-launches:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Fetch latest Big-AI launches & update launches.json
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: node scripts/refresh-launches.mjs
+
+      - name: Check for data changes
+        id: changes
+        run: |
+          if git diff --quiet src/data/launches.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Verify Next.js build before committing
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          npm ci
+          npm run build
+
+      - name: Commit and push daily edition
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git config user.name "killed-today-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add src/data/launches.json
+          git commit -m "chore(daily): refresh AI casualty edition ($(date -u +'%Y-%m-%d'))"
+          git push
