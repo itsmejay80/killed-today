@@ -2,6 +2,8 @@
 
 > **The Daily Big-AI Startup Casualty Index** — tracking everyday launches from major AI labs and counting how many startups in the same sector got vaporized before lunch.
 
+**Live Demo:** [https://killed-today-rust.vercel.app](https://killed-today-rust.vercel.app)
+
 Built with **Next.js 15 (App Router)**, **React 19**, **TypeScript**, and **Tailwind CSS v4** in a satirical financial-broadsheet aesthetic.
 
 ---
