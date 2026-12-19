@@ -1,23 +1,75 @@
 {
-  "lastUpdated": "2026-12-18T18:28:49.048Z",
+  "lastUpdated": "2026-12-19T17:57:17.357Z",
   "tickerHeadlines": [
+    "BREAKING: Google ships EFF calls on Google to let everyone turn off → 310 autonomous agents & workflows startups enter immediate crisis mode",
     "BREAKING: Google ships Titanium → 442 ai wrapper & workflow tools startups enter immediate crisis mode",
     "BREAKING: Google ships Titanium → 442 ai wrapper & workflow tools startups enter immediate crisis mode",
     "BREAKING: Anthropic ships intentionally obfuscated Lean proofs for cla → 487 ai wrapper & workflow tools startups enter immediate crisis mode",
     "BREAKING: Anthropic ships Claude Phone Widgets → 412 mobile-AI startups update landing page to \"Enterprise Agentic OS\"",
     "ALERT: OpenAI launches Skydive → $3.14B in Series A browser-wrapper startups enter immediate hospice",
     "FLASH: Google embeds Gemini Agent into Gmail & Calendar for $0 → 524 AI Executive Assistants spotted updating LinkedIn",
-    "MARKET WATCH: Average time from Big AI keynote to founder \"Actually this validates our thesis 🧵\" tweet hits record 11m 42s",
-    "REPORT: YC Demo Day slides mentioning \"proprietary prompt chain\" down 94% since 9:00 AM PST"
+    "MARKET WATCH: Average time from Big AI keynote to founder \"Actually this validates our thesis 🧵\" tweet hits record 11m 42s"
   ],
   "launches": [
+    {
+      "id": "google-eff-calls-on-google-to-let-everyone-turn--2026-12-19",
+      "company": "Google",
+      "productName": "EFF calls on Google to let everyone turn off",
+      "sector": "Autonomous Agents & Workflows",
+      "timeBucket": "today",
+      "timestampLabel": "TODAY • LIVE FEED (TECHCRUNCH AI)",
+      "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension; 310 autonomous agents & workflows startups enter immediate crisis mode",
+      "officialPitch": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "whatFoundersHeard": "Your entire autonomous agents & workflows roadmap just became a native feature inside Google.",
+      "startupsKilled": 310,
+      "vcBurnedMillions": 805,
+      "survivalRatePct": 4.8,
+      "panicPivots": 90,
+      "defconLevel": "CRITICAL",
+      "respectsCount": 290,
+      "casualties": [
+        {
+          "id": "auto-1378090730-0",
+          "name": "AutoHQ",
+          "domain": "autohq.ai",
+          "batch": "YC S24",
+          "raisedMillions": 7.2,
+          "originalPitch": "AI-native autonomous agents & workflows startup built on foundation APIs.",
+          "status": "PIVOTING TO B2B",
+          "founderQuote": "Excited to partner with the big labs by pivoting into an enterprise observability dashboard for this exact feature!",
+          "timeToCope": "26m 25s"
+        },
+        {
+          "id": "auto-1378090730-1",
+          "name": "OmniLabs",
+          "domain": "omnilabs.ai",
+          "batch": "YC W24",
+          "raisedMillions": 16.1,
+          "originalPitch": "AI-native autonomous agents & workflows startup built on foundation APIs.",
+          "status": "OPEN-SOURCING",
+          "founderQuote": "We have always believed in open innovation, which is why we are open-sourcing our repo and moving to Lisbon.",
+          "timeToCope": "10m 51s"
+        },
+        {
+          "id": "auto-1378090730-2",
+          "name": "AgentLabs",
+          "domain": "agentlabs.ai",
+          "batch": "Pre-Seed",
+          "raisedMillions": 4.4,
+          "originalPitch": "AI-native autonomous agents & workflows startup built on foundation APIs.",
+          "status": "OPEN-SOURCING",
+          "founderQuote": "We have always believed in open innovation, which is why we are open-sourcing our repo and moving to Lisbon.",
+          "timeToCope": "23m 36s"
+        }
+      ]
+    },
     {
       "id": "google-titanium-2026-12-18",
       "company": "Google",
       "productName": "Titanium",
       "sector": "AI Wrapper & Workflow Tools",
-      "timeBucket": "today",
-      "timestampLabel": "TODAY • LIVE FEED (TECHCRUNCH AI)",
+      "timeBucket": "yesterday",
+      "timestampLabel": "YESTERDAY • LIVE FEED (TECHCRUNCH AI)",
       "headline": "Google launches Titanium, its first dedicated frontier cyber model; 442 ai wrapper & workflow tools startups enter immediate crisis mode",
       "officialPitch": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
       "whatFoundersHeard": "Your entire ai wrapper & workflow tools roadmap just became a native feature inside Google.",
@@ -68,8 +120,8 @@
       "company": "Google",
       "productName": "Titanium",
       "sector": "AI Wrapper & Workflow Tools",
-      "timeBucket": "yesterday",
-      "timestampLabel": "YESTERDAY • LIVE FEED (TECHCRUNCH AI)",
+      "timeBucket": "this-week",
+      "timestampLabel": "THIS WEEK • LIVE FEED (TECHCRUNCH AI)",
       "headline": "Google launches Titanium, its first dedicated frontier cyber model; 442 ai wrapper & workflow tools startups enter immediate crisis mode",
       "officialPitch": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
       "whatFoundersHeard": "Your entire ai wrapper & workflow tools roadmap just became a native feature inside Google.",
