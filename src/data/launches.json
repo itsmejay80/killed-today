@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-22T20:04:17.935Z",
+  "lastUpdated": "2026-12-23T19:43:45.567Z",
   "tickerHeadlines": [
     "BREAKING: Anthropic ships new Sonnet and Opus models with enhanced 3D  → 494 ai wrapper & workflow tools startups enter immediate crisis mode",
     "BREAKING: Anthropic ships new Sonnet and Opus models with enhanced 3D  → 494 ai wrapper & workflow tools startups enter immediate crisis mode",
+    "BREAKING: Anthropic ships new Sonnet and Opus models with enhanced 3D  → 494 ai wrapper & workflow tools startups enter immediate crisis mode",
     "BREAKING: Google ships EFF calls on Google to let everyone turn off → 310 autonomous agents & workflows startups enter immediate crisis mode",
     "BREAKING: Google ships EFF calls on Google to let everyone turn off → 310 autonomous agents & workflows startups enter immediate crisis mode",
     "BREAKING: Google ships EFF calls on Google to let everyone turn off → 310 autonomous agents & workflows startups enter immediate crisis mode",
     "BREAKING: Google ships Titanium → 442 ai wrapper & workflow tools startups enter immediate crisis mode",
-    "BREAKING: Google ships Titanium → 442 ai wrapper & workflow tools startups enter immediate crisis mode",
-    "BREAKING: Anthropic ships intentionally obfuscated Lean proofs for cla → 487 ai wrapper & workflow tools startups enter immediate crisis mode"
+    "BREAKING: Google ships Titanium → 442 ai wrapper & workflow tools startups enter immediate crisis mode"
   ],
   "launches": [
     {
-      "id": "anthropic-new-sonnet-and-opus-models-with-enhanc-2026-12-22",
+      "id": "anthropic-new-sonnet-and-opus-models-with-enhanc-2026-12-23",
       "company": "Anthropic",
       "productName": "new Sonnet and Opus models with enhanced 3D ",
       "sector": "AI Wrapper & Workflow Tools",
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "id": "anthropic-new-sonnet-and-opus-models-with-enhanc-2026-12-21",
+      "id": "anthropic-new-sonnet-and-opus-models-with-enhanc-2026-12-22",
       "company": "Anthropic",
       "productName": "new Sonnet and Opus models with enhanced 3D ",
       "sector": "AI Wrapper & Workflow Tools",
@@ -116,12 +116,64 @@
       ]
     },
     {
+      "id": "anthropic-new-sonnet-and-opus-models-with-enhanc-2026-12-21",
+      "company": "Anthropic",
+      "productName": "new Sonnet and Opus models with enhanced 3D ",
+      "sector": "AI Wrapper & Workflow Tools",
+      "timeBucket": "this-week",
+      "timestampLabel": "THIS WEEK • LIVE FEED (TECHCRUNCH AI)",
+      "headline": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills; 494 ai wrapper & workflow tools startups enter immediate crisis mode",
+      "officialPitch": "Pricing will remain the same for both models.",
+      "whatFoundersHeard": "Your entire ai wrapper & workflow tools roadmap just became a native feature inside Anthropic.",
+      "startupsKilled": 494,
+      "vcBurnedMillions": 2225,
+      "survivalRatePct": 7.2,
+      "panicPivots": 143,
+      "defconLevel": "EXTINCTION",
+      "respectsCount": 154,
+      "casualties": [
+        {
+          "id": "auto-287040374-0",
+          "name": "AutoPilot",
+          "domain": "autopilot.ai",
+          "batch": "YC S24",
+          "raisedMillions": 15.6,
+          "originalPitch": "AI-native ai wrapper & workflow tools startup built on foundation APIs.",
+          "status": "PIVOTING TO B2B",
+          "founderQuote": "Excited to partner with the big labs by pivoting into an enterprise observability dashboard for this exact feature!",
+          "timeToCope": "25m 17s"
+        },
+        {
+          "id": "auto-287040374-1",
+          "name": "PilotFlow",
+          "domain": "pilotflow.ai",
+          "batch": "Series A",
+          "raisedMillions": 4.9,
+          "originalPitch": "AI-native ai wrapper & workflow tools startup built on foundation APIs.",
+          "status": "OPEN-SOURCING",
+          "founderQuote": "We have always believed in open innovation, which is why we are open-sourcing our repo and moving to Lisbon.",
+          "timeToCope": "13m 26s"
+        },
+        {
+          "id": "auto-287040374-2",
+          "name": "CortexOS",
+          "domain": "cortexos.ai",
+          "batch": "Seed",
+          "raisedMillions": 2.8,
+          "originalPitch": "AI-native ai wrapper & workflow tools startup built on foundation APIs.",
+          "status": "OPEN-SOURCING",
+          "founderQuote": "We have always believed in open innovation, which is why we are open-sourcing our repo and moving to Lisbon.",
+          "timeToCope": "17m 44s"
+        }
+      ]
+    },
+    {
       "id": "google-eff-calls-on-google-to-let-everyone-turn--2026-12-21",
       "company": "Google",
       "productName": "EFF calls on Google to let everyone turn off",
       "sector": "Autonomous Agents & Workflows",
-      "timeBucket": "yesterday",
-      "timestampLabel": "YESTERDAY • LIVE FEED (TECHCRUNCH AI)",
+      "timeBucket": "this-week",
+      "timestampLabel": "THIS WEEK • LIVE FEED (TECHCRUNCH AI)",
       "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension; 310 autonomous agents & workflows startups enter immediate crisis mode",
       "officialPitch": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
       "whatFoundersHeard": "Your entire autonomous agents & workflows roadmap just became a native feature inside Google.",
@@ -769,36 +821,6 @@
           "status": "VAPORIZED",
           "founderQuote": "Closing up shop. DM if you want to buy a slightly used Framer template.",
           "timeToCope": "44m 50s"
-        }
-      ]
-    },
-    {
-      "id": "perplexity-deep-shopper",
-      "company": "Perplexity",
-      "productName": "Deep Shopper Pro",
-      "sector": "AI Shopping & Product Discovery",
-      "timeBucket": "this-week",
-      "timestampLabel": "4 DAYS AGO • 08:45 AM PST",
-      "headline": "Perplexity launches one-tap Deep Shopper; 118 \"AI Shopping Concierge\" startups realize affiliate links are not a moat",
-      "officialPitch": "Compare specs, spot fake reviews, track historical prices, and check out across 40,000 merchants without opening a single tab.",
-      "whatFoundersHeard": "Your conversational sneaker finder just lost both its users and its Amazon Associates check.",
-      "startupsKilled": 118,
-      "vcBurnedMillions": 275,
-      "survivalRatePct": 9.2,
-      "panicPivots": 31,
-      "defconLevel": "ELEVATED",
-      "respectsCount": 519,
-      "casualties": [
-        {
-          "id": "cartwhisper",
-          "name": "CartWhisper",
-          "domain": "cartwhisper.shop",
-          "batch": "Seed",
-          "raisedMillions": 5.2,
-          "originalPitch": "Your personal AI stylist and deal hunter.",
-          "status": "PIVOTING TO B2B",
-          "founderQuote": "Consumer shopping was always just our wedge into enterprise supply-chain ERP.",
-          "timeToCope": "18m 36s"
         }
       ]
     }
